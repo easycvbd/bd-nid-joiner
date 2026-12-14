@@ -1,48 +1,35 @@
-# 🪪 BD NID Joiner — Easy CV BD | এনআইডি জয়েনার অনলাইন
+# এনআইডি জয়েনার — NID Card Joiner Online Bangladesh
 
-![Easy CV BD](https://img.shields.io/badge/Easy%20CV%20BD-Bangladesh-0a7d42) ![Bangla + English](https://img.shields.io/badge/Bangla%20%2B%20English-Guide-blue) ![README Only](https://img.shields.io/badge/README-Only%20Demo-orange) ![No Source Code](https://img.shields.io/badge/No-Source%20Code-red)
+চাকরি, ব্যাংক বা ভর্তির আবেদনে জাতীয় পরিচয়পত্রের **সামনে ও পেছনে দুই পাশ এক ফাইলে** চাওয়া হয় প্রায়ই। Easy CV BD-এর **NID joiner** দিয়ে দুই পাশের ছবি তুলে কোণা ঠিক করে A4 পৃষ্ঠায় পাশাপাশি বা উপর-নিচে সাজিয়ে এক ফাইলে download করা যায়।
 
-**Join NID card front and back into one image/file** with the Easy CV BD BD NID joiner for Bangladesh applications. Use only your own NID and keep it private.
+👉 **[এনআইডির দুই পাশ জোড়া দিন](https://easycvbd.com/tools/nid-joiner.php)**
 
-**Easy CV BD BD এনআইডি জয়েনার দিয়ে এনআইডি কার্ডের সামনে ও পেছনে এক ছবি/ফাইলে জোড়া দিন** বাংলাদেশের আবেদনের জন্য। শুধু নিজের এনআইডি ব্যবহার করুন ও গোপন রাখুন।
+## টুলটিতে যা আছে
 
-> ✅ Public demo/SEO guide only — README only, no source code. / শুধু পাবলিক ডেমো/SEO গাইড — শুধু README, সোর্স কোড নেই।
+- **সামনে ও পেছনে আলাদা upload** — গ্যালারি থেকে ছবি বাছুন অথবা ক্যামেরা দিয়ে সরাসরি তুলুন
+- **৪ কোণা সিলেক্ট** — কার্ডের চার কোণা ধরে বাঁকা ছবিও সোজা করে crop হয়
+- **দুই ধরনের layout** — আড়াআড়ি (side-by-side) অথবা উপর-নিচ (top-bottom)
+- **A4 live preview** — print করলে কেমন দেখাবে তা আগেই দেখা যায়
+- **তিন ফরম্যাটে download** — A4 PDF, HD JPG ও PNG; সরাসরি share-ও করা যায়
 
-## 🔗 Links / লিংক
+## কীভাবে ব্যবহার করবেন
 
-| Item | Link |
-|---|---|
-| 👉 Live tool / লাইভ টুল | https://easycvbd.com/tools/nid-joiner.php |
-| 🛠️ All tools / সব টুল | https://easycvbd.com/tools.php |
-| 🏠 Main site / মূল সাইট | https://easycvbd.com/ |
+1. এনআইডির সামনের পাশের ছবি upload করে ৪টি কোণা কার্ডের সীমানায় বসান।
+2. পেছনের পাশের ছবিতেও একইভাবে কোণা ঠিক করুন।
+3. Layout বেছে preview দেখে PDF/JPG/PNG download করুন।
 
-## ✨ Features / 🇧🇩 ফিচারসমূহ
+## ভালো ফলাফলের টিপস
 
-| English | বাংলা |
-|---|---|
-| NID front-back joining | এনআইডি সামনে-পেছনে জোড়া |
-| One file for applications | আবেদনের জন্য এক ফাইল |
-| Download-ready output | ডাউনলোড-রেডি আউটপুট |
-| Mobile & computer friendly | মোবাইল ও কম্পিউটারে চলে |
+পর্যাপ্ত আলোতে, ছায়া ছাড়া ও কার্ড সোজা রেখে ছবি তুললে লেখা পরিষ্কার আসে। আবেদনে পাঠানোর আগে ছবির সব তথ্য পড়া যাচ্ছে কিনা যাচাই করুন।
 
-## 📝 How to use / কীভাবে ব্যবহার করবেন
+## সাধারণ প্রশ্ন
 
-1. 👉 Open the live tool. / লাইভ টুল খুলুন।
-2. 📤 Upload NID front & back images. / এনআইডির সামনে ও পেছনের ছবি আপলোড করুন।
-3. 🪪 Join and download. / জোড়া দিয়ে ডাউনলোড করুন।
+**কোন ফরম্যাটে পাঠাব?**
+আবেদনের শর্ত অনুযায়ী PDF বা JPG বেছে নিন; print-এর জন্য A4 PDF সুবিধাজনক।
 
-## 🖼️ Screenshot / স্ক্রিনশট
+**আবেদনের ছবিও লাগবে?**
+[Govt Photo Resizer](https://easycvbd.com/tools/government-300x300-crop.php) দিয়ে 300×300 ছবি তৈরি করুন।
 
-Screenshot placeholder: live tool above; no screenshot file or source code here. / স্ক্রিনশট প্লেসহোল্ডার: লাইভ টুল উপরে; এখানে স্ক্রিনশট ফাইল বা সোর্স কোড নেই।
+---
 
-## 🔑 Keywords / কিওয়ার্ড
-
-`bd nid joiner` · `nid front back join` · `এনআইডি জয়েনার` · `এনআইডি সামনে পেছনে একসাথে` · `easycvbd`
-
-## ❓ FAQ / সাধারণ প্রশ্ন
-
-| Question | প্রশ্ন | Answer / উত্তর |
-|---|---|---|
-| Free to start? | ফ্রি কি? | ✅ Yes, in the browser. / হ্যাঁ, ব্রাউজারেই। |
-| Privacy? | গোপনীয়তা? | 🔒 Only your own NID; never share publicly. / শুধু নিজের এনআইডি; প্রকাশ্যে শেয়ার নয়। |
-| Source code? | সোর্স কোড আছে কি? | ❌ No, README-only demo. / না, শুধু README ডেমো। |
+*Easy CV BD — এনআইডি টুল, CV ও career সেবা: [easycvbd.com](https://easycvbd.com/)*
